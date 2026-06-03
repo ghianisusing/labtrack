@@ -1,0 +1,41 @@
+[2026-01-25 15:04:39] Action received: borrow for User ID: 2
+[2026-01-25 15:04:39] Current Session Role: user
+[2026-01-25 15:08:11] Action received: return for User ID: 2
+[2026-01-25 15:08:11] Current Session Role: user
+[2026-02-27 13:50:25] Action received: borrow for User ID: 2
+[2026-02-27 13:50:25] Current Session Role: user
+[2026-02-27 14:47:18] Action received: approve_borrow for User ID: 2
+[2026-02-27 14:47:18] Current Session Role: admin
+[2026-02-27 14:47:29] Action received: return for User ID: 2
+[2026-02-27 14:47:29] Current Session Role: admin
+[2026-02-28 01:05:15] Action received: borrow for User ID: 3
+[2026-02-28 01:05:15] Current Session Role: user
+[2026-02-28 01:18:58] Action received: deny_borrow for User ID: 3
+[2026-02-28 01:18:58] Current Session Role: admin
+[2026-02-28 04:37:27] Action received: borrow for User ID: 2
+[2026-02-28 04:37:27] Current Session Role: user
+[2026-02-28 04:37:44] Action received: approve_borrow for User ID: 2
+[2026-02-28 04:37:44] Current Session Role: admin
+[2026-02-28 04:38:36] Action received: return for User ID: 2
+[2026-02-28 04:38:36] Current Session Role: user
+[2026-02-28 04:43:18] Action received: borrow for User ID: 3
+[2026-02-28 04:43:18] Current Session Role: user
+[2026-02-28 04:43:31] Action received: approve_borrow for User ID: 3
+[2026-02-28 04:43:31] Current Session Role: admin
+[2026-02-28 04:43:45] Action received: return for User ID: 3
+[2026-02-28 04:43:45] Current Session Role: admin
+[2026-03-01 11:30:21] Action received: borrow for User ID: 2
+[2026-03-01 11:30:21] Current Session Role: user
+[2026-03-01 11:30:32] Action received: approve_borrow for User ID: 2
+[2026-03-01 11:30:32] Current Session Role: admin
+[2026-03-01 11:30:57] Action received: return for User ID: 2
+[2026-03-01 11:30:57] Current Session Role: admin
+[2026-03-02 16:00:19] Action received: borrow for User ID: 2
+[2026-03-02 16:00:19] Current Session Role: user
+[2026-03-12 19:11:05] Action received: deny_borrow for User ID: 2
+[2026-03-12 19:11:05] Current Session Role: admin
+[2026-03-12 19:11:12] Action received: exit_admin for User ID: 2
+[2026-03-12 19:11:12] Current Session Role: admin
+[2026-03-12 19:11:12] Executing exit_admin...
+[2026-03-12 19:11:12] Database updated role to 'user' for ID: 2
+[2026-03-12 19:11:12] Session role set to 'user'. Redirecting...

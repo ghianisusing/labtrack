@@ -2,11 +2,8 @@
 session_start();
 
 $errors = [
-    'login' => $_SESSION['login_error'] ?? '',
-    'register' => $_SESSION['register_error'] ?? ''
+    'login' => $_SESSION['login_error'] ?? ''
 ];
-
-$activeForm = $_SESSION['active_form'] ?? 'login';
 
 session_unset();
 
@@ -26,12 +23,12 @@ function showError($error) {
 </head>
 <body>
     <div class="wrapper">
-        <form action="login_register.php" method="post">  <!-- Updated to match filename -->
+        <form action="login_register.php" method="post">
             <input type="hidden" name="action" value="login">
             <h1>Login</h1>
             <?= showError($errors['login']); ?>
             <div class="input-box">
-                <input type="email" name="email" placeholder="Email" required>
+                <input type="text" name="username" placeholder="Username" required>
                 <i class='bx bxs-user'></i>
             </div>
             <div class="input-box">
@@ -40,7 +37,7 @@ function showError($error) {
             </div>
             <div class="remember-forgot">
                 <label><input type="checkbox">Remember Me</label>
-                <a href="#">Forgot Password?</a>
+                <a href="forgot_password.php">Forgot Password?</a>
             </div>
             <button type="submit" class="btn">Login</button>
             <div class="register-link">

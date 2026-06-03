@@ -5,10 +5,18 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "msedge",
+            "name": "Launch Chrome (Localhost)",
             "request": "launch",
-            "name": "Open index.html",
-            "file": "c:\\Users\\gioar\\OneDrive\\Documents\\Visual Studio 2022\\log in\\index.html"
+            "type": "chrome",
+            "url": "http://localhost/log in/index.php",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Launch Edge (Localhost)",
+            "request": "launch",
+            "type": "msedge",
+            "url": "http://localhost/log in/index.php",
+            "webRoot": "${workspaceFolder}"
         }
     ]
 }

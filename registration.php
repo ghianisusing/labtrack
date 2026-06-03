@@ -2,11 +2,8 @@
 session_start();
 
 $errors = [
-    'login' => $_SESSION['login_error'] ?? '',
     'register' => $_SESSION['register_error'] ?? ''
 ];
-
-$activeForm = $_SESSION['active_form'] ?? 'login';
 
 session_unset();
 
@@ -26,7 +23,7 @@ function showError($error) {
 </head>
 <body>
     <div class="wrapper">
-        <form action="login_register.php" method="post">  <!-- Updated to match filename -->
+        <form action="login_register.php" method="post">
             <input type="hidden" name="action" value="register">
             <h1>Register</h1>
             <?= showError($errors['register']); ?>

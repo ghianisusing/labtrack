@@ -1,8 +1,12 @@
-document.querySelector('form').addEventListener('submit', function(e) {
-    const password = document.querySelector('input[type="password"]:nth-child(1)').value;
-    const confirmPassword = document.querySelector('input[type="password"]:nth-child(2)').value;
-    if (password !== confirmPassword) {
-        e.preventDefault();
-        alert('Passwords do not match!');
+document.querySelector('form').addEventListener('submit', function (e) {
+    // Only validate confirm password if the field exists (i.e., on registration page)
+    const passwordInput = document.querySelector('input[name="password"]');
+    const confirmPasswordInput = document.querySelector('input[name="confirm_password"]');
+
+    if (passwordInput && confirmPasswordInput) {
+        if (passwordInput.value !== confirmPasswordInput.value) {
+            e.preventDefault();
+            alert('Passwords do not match!');
+        }
     }
 });
